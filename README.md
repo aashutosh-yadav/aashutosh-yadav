@@ -1,4 +1,3 @@
-Hi , I am Ashutosh - backend/distributed systems engineer.
 
 Focused on:
   - Backend system
