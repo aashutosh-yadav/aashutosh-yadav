@@ -4,8 +4,3 @@ Focused on:
   - Distributed systems
   - System Internals
 
-selected work :
-
-- [High-Performance Backend](https://github.com/aashutosh-yadav/Infinity)
-- [Job Queue System](https://github.com/aashutosh-yadav/job-queue)
-
