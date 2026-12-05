@@ -1,9 +1,9 @@
 Hi , I am Ashutosh - backend/distributed systems engineer.
 
 Focused on:
-Backend system
-Distributed systems
-System Internals
+  - Backend system
+  - Distributed systems
+  - System Internals
 
 selected work :
 
