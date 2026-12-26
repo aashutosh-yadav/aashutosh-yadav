@@ -4,9 +4,9 @@ Systems software engineer.
 
 ## Projects
 
-- **[High-Performance Backend](https://infinity-vpko.onrender.com/)** — A fully asynchronous URL shortener built with FastAPI, PostgreSQL, and Redis.
-- **[mini-key-value](https://github.com/aashutosh-yadav/mini-key-value)** — A distributed key-value store in Go, using Hashicorp Raft and BoltDB.
-- **[job-queue](https://github.com/aashutosh-yadav/job-queue)** — A distributed job queue in Go, backed by Redis.
+- **High-Performance Backend** — A fully asynchronous URL shortener built with FastAPI, PostgreSQL, and Redis. [GitHub](https://github.com/aashutosh-yadav/Infinity) · [Live Demo](https://infinity-vpko.onrender.com/)
+- **mini-key-value** — A distributed key-value store in Go, using Hashicorp Raft and BoltDB. [GitHub](https://github.com/aashutosh-yadav/mini-key-value)
+- **job-queue** — A distributed job queue in Go, backed by Redis. [GitHub](https://github.com/aashutosh-yadav/job-queue)
 
 ## Contact
 
